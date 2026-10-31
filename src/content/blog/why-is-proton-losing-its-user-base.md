@@ -5,7 +5,6 @@ pubDate: "Oct 30 2026"
 badge: "opinion"
 slug: "why-is-proton-losing-its-user-base"
 ---
-# Why is Proton losing its user base?
 
 Imagine having to compete with Google and Microsoft for a very specific, niche target audience, achieving a good level of recognition, and starting to shoot yourself in the foot.
 
@@ -51,6 +50,6 @@ Of course, tech companies go through things like these often, and they do lose a
 
 ## My own experience
 
-As I said, I've been using Proton for a long time. I used VPN, Drive, and Mail for free for over a year. And slowly started to use Calendar, Pass, and Authenticator, and decided to pay for Proton Unlimited to have full access to all of them. I even have Proton Meet on my phone, in the hope that I will maybe use it instead of Google Meet.
+As I said, I've been using Proton for a long time. I used VPN, Drive, and Mail for free for over a year. I slowly started to use Calendar, Pass, and Authenticator, and decided to pay for Proton Unlimited to have full access to all of them. I even have Proton Meet on my phone, in the hope that I will maybe use it instead of Google Meet.
 
 I strongly identify with Proton's mission, and happily pay every month to use it (I've watched too many Louis Rossmann videos to pay yearly in advance, precisely for situations like this). I have my personal and business domains with custom addresses in Mail, my backup files in Drive, my MFA codes in Authenticator, many login aliases in Pass, save all my appointments in Calendar, and use VPN almost 24/7. It will definitely be a laborious task to migrate all of it, but if I pay for security and privacy, I expect the devs to always focus on being slower and more careful, even if some think that is "loser thinking".
